@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francis Junk Removal LLC | Premium Hauling & Property Cleanouts</title>
+    <style>
+        /* --- Luxury Modern Design Variables --- */
+        :root {
+            --primary: #0f172a;       /* Deep Luxury Slate */
+            --secondary: #1e293b;     /* Card Background Slate */
+            --accent: #d97706;        /* Premium Amber/Gold */
+            --accent-hover: #b45309;  /* Darker Gold */
+            --text-light: #f8fafc;    /* Clean White */
+            --text-muted: #94a3b8;    /* Muted Gray */
+            --max-width: 1200px;
+            --font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* --- Reset & Base Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: var(--font);
+            background-color: var(--primary);
+            color: var(--text-light);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+        ul {
+            list-style: none;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        .container {
+            width: 90%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 5rem 0;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            border: 2px solid transparent;
+        }
+        .btn:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(217, 119, 6, 0.3);
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+            margin: 0.5rem auto 0;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: rgba(15, 23, 42, 0.95);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 1rem 0;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-img {
+            height: 50px;
+            width: 50px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid var(--accent);
+        }
+        .brand-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: var(--text-light);
+        }
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+        }
+        .nav-menu a {
+            font-weight: 500;
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+        .nav-menu a:hover {
+            color: var(--accent);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding-top: 120px;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://avatars.mds.yandex.net/i?id=0bf5087122cd9a0a4b6777d554194b20e26f23a9-5233982-images-thumbs&n=13') no-repeat center center/cover;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            width: 90%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+        .hero-content h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+        }
+        .hero-image-wrapper img {
+            border-radius: 8px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* --- About Us Section --- */
+        .about {
+            background-color: var(--secondary);
+        }
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .about-content p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        /* --- Services Section --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+        .service-card {
+            background-color: var(--secondary);
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+            border-color: var(--accent);
+        }
+        .service-img {
+            height: 240px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .service-info {
+            padding: 2rem;
+        }
+        .service-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+        .service-info p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+        .services-cta {
+            text-align: center;
+        }
+
+        /* --- Testimonials / Reviews --- */
+        .reviews {
+            background-color: var(--secondary);
+        }
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .review-card {
+            background-color: var(--primary);
+            padding: 2.5rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent);
+        }
+        .stars {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        .review-text {
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+        .review-author {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        /* --- FAQ Section --- */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background-color: var(--secondary);
+            margin-bottom: 1rem;
+            padding: 1.5rem 2rem;
+            border-radius: 4px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .faq-question {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-light);
+        }
+        .faq-answer {
+            color: var(--text-muted);
+        }
+
+        /* --- Footer Section --- */
+        footer {
+            background-color: #0b0f19;
+            padding: 5rem 0 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            width: 90%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding-bottom: 3rem;
+        }
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent);
+        }
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        .footer-links a {
+            color: var(--text-muted);
+        }
+        .footer-links a:hover {
+            color: var(--text-light);
+            padding-left: 5px;
+        }
+        .contact-info li {
+            color: var(--text-muted);
+            margin-bottom: 0.8rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .contact-info span {
+            color: var(--text-light);
+            font-weight: 500;
+        }
+        .map-wrapper {
+            width: 100%;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .map-wrapper iframe {
+            width: 100% !important;
+            height: 200px !important;
+        }
+        .footer-bottom {
+            width: 90%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .footer-bottom a {
+            color: var(--accent);
+        }
+
+        /* --- Responsive Viewports --- */
+        @media (max-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 2rem;
+            }
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none; /* Simplification for clean layout deployment */
+            }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo-area">
+                <img src="https://francisjunkremoval.com/wp-content/uploads/2025/08/image001-1024x1024.png" alt="Francis Junk Removal LLC Logo" class="logo-img">
+                <span class="brand-name">Francis Junk Removal LLC</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <h1>Empowering Reliable Junk Removal in Camino, CA</h1>
+                <p>Clear out the clutter with fast and reliable junk removal. From single items to full property cleanouts, we handle it all. Trust Francis Junk Removal, LLC to make your space clean and stress-free.
+</p>
+                <a href="https://francisjunkremoval.com/" class="btn" target="_blank">Book A Cleanout</a>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="https://avatars.mds.yandex.net/i?id=0bf5087122cd9a0a4b6777d554194b20e26f23a9-5233982-images-thumbs&n=13" alt="Premium Hauling Services Truck">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <p>At Francis Junk Removal, LLC, we take pride in providing fast, reliable, and affordable junk removal solutions for homes and businesses. Our team specializes in clearing out unwanted items, from furniture and appliances to full property cleanouts. With a strong focus on customer satisfaction, we handle every job with care and professionalism.</p>
+                <a href="https://francisjunkremoval.com/about-us/" class="btn" target="_blank">Read Full Story</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Luxury Hauling Services</h2>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=0bf5087122cd9a0a4b6777d554194b20e26f23a9-5233982-images-thumbs&n=13" alt="Junk Removal & Hauling" class="service-img">
+                    <div class="service-info">
+                        <h3>Junk Removal & Hauling</h3>
+                        <p>Comprehensive residential and commercial debris cleanup. We handle the heavy lifting so you don't have to lift a finger.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=ab3e514d5f19be6186a31020670aa37923ff30e9-9221446-images-thumbs&n=13" alt="Dump Runs" class="service-img">
+                    <div class="service-info">
+                        <h3>Dump Runs</h3>
+                        <p>Fast, eco-conscious transport of large, bulky waste directly to licensed recycling centers and regional facilities.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://avatars.mds.yandex.net/i?id=a49808ce4a11e7c04340a31eae8116e13d51784e-5491388-images-thumbs&n=13" alt="Real Estate Cleanups" class="service-img">
+                    <div class="service-info">
+                        <h3>Real Estate Cleanups</h3>
+                        <p>Deep asset cleanouts tailored specifically for realtors, property managers, foreclosures, and swift estate turnovers.</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="services-cta">
+                <a href="https://francisjunkremoval.com/services/" class="btn" target="_blank">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Francis Junk Removal made our estate cleanout incredibly stress-free. Punctual, professional, and very reasonably priced. Highly recommend!"</p>
+                    <div class="review-author">- Sarah M., Camino CA</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Fast, reliable service. They arrived right on time and cleared out a mountain of old commercial warehouse furniture effortlessly."</p>
+                    <div class="review-author">- David K., Business Owner</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The absolute best local service! Transparent pricing and incredibly careful around property walls during a tight furniture extraction."</p>
+                    <div class="review-author">- Linda T., Residential Client</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">What kind of junk items do you remove?</div>
+                    <div class="faq-answer">We remove almost everything from old furniture, appliances, electronics, yard waste, construction debris, to full commercial and residential property clearouts.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How do your booking windows work?</div>
+                    <div class="faq-answer">We offer 24/7 round-the-clock availability to support both urgent real estate turnovers and routine residential pick-ups seamlessly.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Are you fully licensed and insured?</div>
+                    <div class="faq-answer">Yes, Francis Junk Removal LLC is a fully insured and licensed operating entity committed to legal, safe, and sustainable disposal methods.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faq">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li>Address: <span>4370 North Canyon Road, Camino, CA 95709 USA</span></li>
+                    <li>Phone Number: <span>(530) 903-6860</span></li>
+                    <li>Email Address: <span>jesse@francisjunkremoval.com</span></li>
+                    <li>Working Hours: <span>24/7 Available</span></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our Location</h4>
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d191411.41352659618!2d-120.8742744!3d38.7320251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa77a44006926881d%3A0xddddcf642e9733fc!2sFrancis%20Junk%20Removal%20LLC!5e1!3m2!1sen!2s!4v1782849515483!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Ranking Geeks. All Rights Reserved.</p>
+            <p>
+                <a href="https://g.page/r/Cfwzly5kz93dEBM/" target="_blank">Google Business Profile</a> | 
+                <a href="https://www.google.com/search?kgmid=/g/11yhckdmqb" target="_blank">Knowledge Graph</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
